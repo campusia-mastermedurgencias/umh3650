@@ -1,0 +1,78 @@
+{
+  "slug": "umh3650",
+  "name": "umh3650",
+  "tagline": "Urgencias médicas en el área de urgencia hospitalaria I (UMH 3650)",
+  "description": "Seis laboratorios interactivos y un simulacro de examen: escala HEART, QT corregido, CURB-65, Glasgow-Blatchford, escala RACE con ventanas del ictus y qSOFA con shock séptico. Máster en Medicina de Urgencias-Emergencias de la UMH.",
+  "eyebrow": "UMH 3650 · Máster Universitario en Medicina de Urgencias-Emergencias",
+  "h1": "Las escalas, *a pie de cama*",
+  "lede": "Seis laboratorios y un simulacro de examen.",
+  "logo_icon": "chart",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh3650 · Medical emergencies in the hospital emergency department I"
+    },
+    "pt": {
+      "title": "umh3650 · Urgências médicas na área de urgência hospitalar I"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "José Manuel Ramos Rincón",
+      "orcid": "0000-0002-6501-9867",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María Matilde González Tejera",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María Ángeles Carbonell Torregrosa",
+      "orcid": "0000-0002-4418-8442",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Adriana Gil Rodrigo",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María Elena Díaz Fernández",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Pedro Llorens Soriano",
+      "orcid": "0000-0002-9291-7179",
+      "affiliation": "Universidad Miguel Hernández de Elche (profesorado externo)"
+    }
+  ]
+}
